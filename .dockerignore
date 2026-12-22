@@ -1,0 +1,7 @@
+*
+!pyproject.toml
+!uv.lock
+!app
+!obot_rag
+**/__pycache__
+**/.env*
