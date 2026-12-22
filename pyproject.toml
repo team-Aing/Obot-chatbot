@@ -1,0 +1,11 @@
+[project]
+name = "obot-chatbot"
+version = "0.1.0"
+description = "OBot 사용법을 안내하는 챗봇 서버"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.1",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.42.0",
+]
