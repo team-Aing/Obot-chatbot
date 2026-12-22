@@ -1,0 +1,15 @@
+{
+  "id_field": "id",
+  "text_fields": ["title", "content", "steps", "notes", "keywords", "location", "features", "menus", "options", "formats", "errors", "variables", "endpoints", "request_fields", "statuses", "actions", "items", "files", "progress"],
+  "numeric_fields": [],
+  "filter_fields": ["location"],
+  "display_fields": ["title", "content", "steps", "notes", "location"],
+  "doc_summary": "OBot(\uc624\ubd07) \uc11c\ube44\uc2a4\uc758 \uc0ac\uc6a9\ubc95 \uc548\ub0b4 \ubb38\uc11c\uc785\ub2c8\ub2e4. \ub85c\uadf8\uc778, \ubd07 \ub9cc\ub4e4\uae30 6\ub2e8\uacc4, \ud30c\uc77c \ud615\uc2dd, PR \ub0b4\uc6a9, \ubc30\ud3ec, .env \ud0a4 \uc124\uc815, \ucc57\ubd07 API, \ubd07\u00b7\ub370\uc774\ud130 \uad00\ub9ac, \ud0a4 \uc7ac\ubc1c\uae09, \uc124\uc815, \uc694\uae08\uc744 \ub2e4\ub8f9\ub2c8\ub2e4.",
+  "default_top_k": 5,
+  "query_task": "Find the OBot help-document records that best answer a user\u0027s question about how to use the OBot chatbot-building service.",
+  "slug": "obot-rag",
+  "document": "obot_rag.json",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}
