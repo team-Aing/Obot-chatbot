@@ -1,0 +1,6 @@
+{
+  "strategy": "record",
+  "max_chars": 1500,
+  "overlap": 150,
+  "record_template": "[{title}] ({location})\n{content}\n\ub2e8\uacc4: {steps}\n\ucc38\uace0: {notes}\n\ud0a4\uc6cc\ub4dc: {keywords}"
+}

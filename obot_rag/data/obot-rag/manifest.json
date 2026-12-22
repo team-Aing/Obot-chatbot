@@ -1,0 +1,17 @@
+{
+  "obot_template_version": "1.0.0",
+  "slug": "obot-rag",
+  "embedding_mode": "obot",
+  "embedding_model": "obot-embed",
+  "dim": 1024,
+  "normalized": true,
+  "content_hash": "6ba79fcb8ff74bd9c443c0b6360c3fcf2ca5db4de4872b9ef1e1da526c91e47f",
+  "chunk_count": 25,
+  "shards": [
+    {
+      "file": "embeddings-000.f16.npy",
+      "rows": 25,
+      "sha256": "3b37165c0ee21e7212c2a6b025ec4671f8452e7e5e11452564f3f192458fc63f"
+    }
+  ]
+}
