@@ -50,6 +50,7 @@ function add(kind, text) {
 function reset() {
   turns = [];
   $("log").replaceChildren();
+  add("bot", "안녕하세요! 저는 OBot 사용법을 안내하는 챗봇이에요. 봇 만들기, 파일 업로드, 배포, 키 설정, 챗봇 API 등 궁금한 점을 물어보세요.");
   $("message").focus();
 }
 
@@ -119,6 +120,7 @@ $("form").addEventListener("submit", async (e) => {
   }
 });
 
+reset();
 init();
 </script>
 </body>
