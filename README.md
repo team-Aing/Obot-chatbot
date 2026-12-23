@@ -12,7 +12,18 @@
 <a href="https://github.com/team-Aing/Obot-client"><b>Obot-client</b></a>
 </p>
 
+<p>
+<img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3.12" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/uv-DE5FE9?style=flat&logo=uv&logoColor=white" alt="uv" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+<a href="https://obot.https.gsmsv.site"><img src="https://raw.githubusercontent.com/team-Aing/Obot-client/main/src/app/opengraph-image.png" alt="OBot: 데이터 파일 하나로, 레포에 챗봇을." width="800" /></a>
+
 </div>
+
+<br/>
 
 ## 소개
 
@@ -24,6 +35,8 @@ flowchart LR
     A["OBot 웹<br/>OBot 도우미"] --> B["OBot Server<br/>POST /guide/chat"]
     B --> C["이 챗봇<br/>POST /obot/bots/obot/chat"]
 ```
+
+<br/>
 
 ## 실행
 
@@ -47,7 +60,10 @@ uv run uvicorn app.main:app --reload
 | `OBOT_EMBED_KEY` | O | OBot 임베딩 키. 질문을 검색할 때 씁니다 |
 | `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` / `GEMINI_API_KEY` / `OBOT_LLM_KEY` | 넷 중 하나 | 답변 LLM 키. 여러 개를 넣으면 왼쪽부터 먼저 쓰입니다. 운영은 `OBOT_LLM_KEY`를 씁니다 |
 
-키는 OBot의 **나의 RAG** 상세 화면에서 복사합니다. `.env`는 커밋하지 마세요.
+> [!TIP]
+> 키는 OBot의 **나의 RAG** 상세 화면에서 복사합니다. `.env`는 커밋하지 마세요.
+
+<br/>
 
 ## API
 
@@ -65,6 +81,8 @@ curl -X POST http://localhost:8000/obot/bots/obot/chat \
 
 `history`(이전 대화, 최대 20개)와 `top_k`(검색할 조각 수, 1–20)도 보낼 수 있습니다. 질문은 1,000자까지입니다.
 
+<br/>
+
 ## 구조
 
 ```
@@ -76,10 +94,14 @@ obot_rag/                    # OBot이 PR로 만든 챗봇 코드
 smoke_test.py                # 실행 중인 서버 점검
 ```
 
+<br/>
+
 ## 답변 내용 바꾸기
 
 - **안내 문서:** OBot의 나의 RAG에서 문서를 교체하고 **변경사항 PR 보내기**를 누른 뒤 머지합니다. 문서와 인덱스가 짝이 맞아야 하므로 `obot_rag/data/`를 손으로 고치지 마세요.
 - **말투와 규칙:** 시스템 프롬프트는 `obot_rag/bots/obot.md`에 있습니다. 여기서만 고치면 다음에 OBot이 보내는 봇 PR이 덮어쓸 수 있으니, OBot의 봇 수정 화면에도 똑같이 반영하세요.
+
+<br/>
 
 ## 배포
 
@@ -92,4 +114,5 @@ docker run --env-file .env -p 8000:8000 obot-chatbot
 uv run smoke_test.py http://localhost:8000   # 배포 후에는 배포 주소로 실행
 ```
 
-**이 레포는 자동 배포되지 않습니다.** 머지한 뒤 운영 서버의 `Obot-chatbot` 폴더에서 최신 코드를 받고 `docker compose up -d --build`를 실행해야 반영됩니다. `docker-compose.yml`은 서버에만 있습니다.
+> [!IMPORTANT]
+> **이 레포는 자동 배포되지 않습니다.** 머지한 뒤 운영 서버의 `Obot-chatbot` 폴더에서 최신 코드를 받고 `docker compose up -d --build`를 실행해야 반영됩니다. `docker-compose.yml`은 서버에만 있습니다.
